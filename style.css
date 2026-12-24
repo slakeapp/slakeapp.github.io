@@ -1,0 +1,83 @@
+:root {
+  --ground: #1a5cff;
+  --ink: #fff;
+  --line: rgb(255 255 255 / 0.35);
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font:
+    500 18px/1.6 Futura,
+    'Century Gothic',
+    'Avenir Next',
+    system-ui,
+    sans-serif;
+}
+main {
+  max-width: 660px;
+  margin: 0 auto;
+  padding: 36px 24px 56px;
+}
+header,
+nav,
+header a:first-child {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+header {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 44px;
+}
+header a {
+  text-decoration: none;
+  font-weight: 700;
+}
+nav {
+  gap: 22px;
+}
+img {
+  width: 44px;
+  border-radius: 10px;
+}
+img.big {
+  width: 104px;
+  border-radius: 24px;
+  margin: 24px 0 20px;
+}
+h1 {
+  font-size: clamp(38px, 9vw, 60px);
+  line-height: 1.05;
+  font-weight: 700;
+  margin: 0 0 18px;
+}
+h2 {
+  font-size: 21px;
+  font-weight: 700;
+  margin: 36px 0 6px;
+}
+p {
+  margin: 0 0 14px;
+}
+.lead {
+  font-size: 21px;
+  line-height: 1.5;
+}
+a {
+  color: inherit;
+}
+.links a {
+  margin-right: 24px;
+  font-weight: 700;
+}
+footer {
+  margin-top: 56px;
+  padding-top: 18px;
+  border-top: 2px solid var(--line);
+  font-size: 15px;
+}
